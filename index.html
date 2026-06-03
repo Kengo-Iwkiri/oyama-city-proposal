@@ -1,0 +1,841 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>小山市 地域創生DX事業 提案書</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&family=Noto+Serif+JP:wght@500;600;700&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<style>
+  html,body{margin:0;background:#0c1322;}
+</style>
+</head>
+<body>
+<deck-stage width="1920" height="1080">
+
+  <!-- ============ 01 COVER ============ -->
+  <section data-label="表紙">
+    <div class="slide divider center" style="padding:120px 150px;">
+      <div style="position:absolute; inset:0; background:
+        radial-gradient(1200px 700px at 82% 12%, rgba(44,108,176,.20), transparent 60%),
+        radial-gradient(900px 600px at 12% 95%, rgba(174,134,58,.12), transparent 60%);"></div>
+      <div style="position:relative; display:flex; flex-direction:column; height:100%;">
+        <div class="row center-y" style="gap:20px;">
+          <img src="assets/logo-unispect-white.png" alt="Unispect" style="height:62px;">
+          <span style="width:1px;height:46px;background:rgba(255,255,255,.25);"></span>
+          <span style="font-size:21px;color:var(--on-navy-2);letter-spacing:.04em;font-weight:500;white-space:nowrap;">学生団体 Unispect ／ 合同会社CDM</span>
+        </div>
+
+        <div class="grow"></div>
+
+        <div class="kicker" style="margin-bottom:30px;">PROPOSAL FOR OYAMA CITY</div>
+        <h1 style="font-family:var(--serif);font-weight:700;font-size:104px;line-height:1.18;color:#fff;margin:0;letter-spacing:.01em;">
+          小山市 地域創生<span style="color:var(--blue);">DX</span>事業<br>提案書
+        </h1>
+        <p style="font-size:31px;color:var(--on-navy);margin:40px 0 0;line-height:1.7;font-weight:400;max-width:1100px;">
+          「電話でしか予約できない店」を変える。<br>
+          <span style="color:var(--on-navy-2);">地方の中小店舗を、デジタルで若者とつなぐ実証実験のご提案。</span>
+        </p>
+
+        <div class="grow"></div>
+
+        <div class="row" style="gap:64px;align-items:flex-end;">
+          <div class="col" style="gap:6px;">
+            <span style="font-size:17px;color:var(--on-navy-2);letter-spacing:.12em;font-family:var(--num);font-weight:600;">PROPOSER</span>
+            <span style="font-size:23px;color:#fff;font-weight:600;white-space:nowrap;">Unispect代表　黒瀬 海月</span>
+          </div>
+          <span style="width:1px;height:54px;background:rgba(255,255,255,.18);"></span>
+          <div class="col" style="gap:6px;">
+            <span style="font-size:17px;color:var(--on-navy-2);letter-spacing:.12em;font-family:var(--num);font-weight:600;">DATE</span>
+            <span style="font-size:23px;color:#fff;font-weight:600;">2025年</span>
+          </div>
+          <div class="grow"></div>
+          <span style="font-size:19px;color:var(--on-navy-2);white-space:nowrap;">栃木県小山市 御中</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 02 AGENDA ============ -->
+  <section data-label="目次">
+    <div class="slide">
+      <div class="head">
+        <div class="sec-no"><span class="bar"></span>CONTENTS</div>
+      </div>
+      <h2 style="font-family:var(--serif);font-weight:700;font-size:52px;color:var(--navy);margin:-22px 0 50px;">本日お話しすること</h2>
+      <div style="display:grid;grid-template-columns:1fr 1fr;column-gap:90px;row-gap:0;flex:1;">
+        <div class="col">
+          <div class="ag"><span class="agn">01</span><div class="agt"><b>はじめに</b><span>なぜ私たちが小山市を選んだのか</span></div></div>
+          <div class="ag"><span class="agn">02</span><div class="agt"><b>小山市の現状と課題</b><span>強み・地元消費の空洞化・予約の壁</span></div></div>
+          <div class="ag"><span class="agn">03</span><div class="agt"><b>私たちが提供する解決策</b><span>LINE予約／HP・MEO／SNS運用</span></div></div>
+          <div class="ag"><span class="agn">04</span><div class="agt"><b>ABCテスト（実証実験）</b><span>対象業種・料金比較・KPI設計</span></div></div>
+          <div class="ag"><span class="agn">05</span><div class="agt"><b>小山市にとってのメリット</b><span>地域経済・若者定着・先進事例発信</span></div></div>
+          <div class="ag last"><span class="agn">06</span><div class="agt"><b>なぜ学生チームなのか</b><span>コスト・若者視点・本物の技術</span></div></div>
+        </div>
+        <div class="col">
+          <div class="ag"><span class="agn">07</span><div class="agt"><b>費用負担の分担</b><span>行政・店舗・Unispectの役割</span></div></div>
+          <div class="ag"><span class="agn">08</span><div class="agt"><b>リスクと対策</b><span>想定リスクと対応方針</span></div></div>
+          <div class="ag"><span class="agn">09</span><div class="agt"><b>行政との連携で描ける未来</b><span>一緒に動いてほしい</span></div></div>
+          <div class="ag"><span class="agn">10</span><div class="agt"><b>ロードマップ</b><span>4フェーズの進め方</span></div></div>
+          <div class="ag"><span class="agn">11</span><div class="agt"><b>私たちについて</b><span>Unispect／合同会社CDM</span></div></div>
+          <div class="ag last"><span class="agn">12</span><div class="agt"><b>ご連絡先</b><span>お問い合わせ</span></div></div>
+        </div>
+      </div>
+      <div class="foot"><span class="brand"><img src="assets/logo-unispect.png" style="height:24px;opacity:.6;"> 小山市 地域創生DX事業 提案書</span><span class="pg">02</span></div>
+    </div>
+  </section>
+
+  <!-- ============ 03 — 01 はじめに ============ -->
+  <section data-label="01 はじめに">
+    <div class="slide">
+      <div class="head">
+        <div class="sec-no"><span class="bar"></span>01 ｜ はじめに</div>
+      </div>
+      <h2 style="font-family:var(--serif);font-weight:700;font-size:52px;color:var(--navy);margin:-22px 0 44px;">私たちが小山市を選んだ理由</h2>
+
+      <div class="row gap-l" style="flex:1;align-items:stretch;">
+        <div class="col" style="flex:1.05;justify-content:center;">
+          <p class="body" style="margin:0 0 30px;color:var(--text-2);">
+            私たちUnispectは、大学生と企業・地域をつなぐ支援チームです。SNS運用・Web制作・システム開発・採用支援を一気通貫で手がけ、全国80社以上を支援してきました。その経験から、一つの確信に辿り着きました。
+          </p>
+          <div class="quote-card">
+            <span class="qc-mark">“</span>
+            <p class="quote" style="font-size:40px;margin:0;">
+              地方の中小店舗が抱える集客課題の根本は、<br><span class="hl">「デジタルの入口がない」</span>ことだ。
+            </p>
+          </div>
+        </div>
+
+        <div class="col gap-m" style="flex:1;">
+          <div class="card" style="padding:36px 40px;display:flex;gap:26px;align-items:flex-start;flex:1;">
+            <span class="rn">1</span>
+            <div>
+              <div style="font-size:27px;font-weight:700;color:var(--navy);margin-bottom:12px;">メンバーが小山市出身</div>
+              <p class="body" style="margin:0;font-size:22px;color:var(--text-2);">メンバーの岩切は小山市生まれ・小山市育ち。商店街が寂しくなる様子をそばで見続け、その原因が「デジタルの壁」にあると確信しました。<b style="color:var(--navy);">この提案は、地元への恩返しでもあります。</b></p>
+            </div>
+          </div>
+          <div class="card" style="padding:36px 40px;display:flex;gap:26px;align-items:flex-start;flex:1;">
+            <span class="rn">2</span>
+            <div>
+              <div style="font-size:27px;font-weight:700;color:var(--navy);margin-bottom:12px;">最も「伸びしろ」が大きい市</div>
+              <p class="body" style="margin:0;font-size:22px;color:var(--text-2);">商圏規模・産業基盤・東京アクセス── 条件が揃いながら、地元消費にはまだ大きな余地が残っています。だからこそ、小山市を実証実験のフィールドに選びました。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="foot"><span class="brand"><img src="assets/logo-unispect.png" style="height:24px;opacity:.6;"> 小山市 地域創生DX事業 提案書</span><span class="pg">03</span></div>
+    </div>
+  </section>
+
+  <!-- ============ 04 — 02 小山市の強み ============ -->
+  <section data-label="02 小山市の強み">
+    <div class="slide">
+      <div class="head">
+        <div class="sec-no"><span class="bar"></span>02 ｜ 小山市の現状と課題</div>
+      </div>
+      <h2 style="font-family:var(--serif);font-weight:700;font-size:52px;color:var(--navy);margin:-22px 0 14px;">土台は十分にある ── 小山市の強み</h2>
+      <p class="body" style="margin:0 0 40px;color:var(--text-2);font-size:23px;">栃木県第2の都市。商圏規模・産業基盤が厚く、相対的に若い消費者が多い。</p>
+
+      <div class="row gap-m" style="flex:1;align-items:stretch;">
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:26px;flex:1.5;">
+          <div class="card stat" style="padding:34px 38px;display:flex;flex-direction:column;justify-content:center;">
+            <div><span class="n" style="font-size:62px;">16.6</span><span class="u">万人</span></div>
+            <div class="lbl">人口 ── 栃木県第2の都市、十分な商圏規模</div>
+          </div>
+          <div class="card stat" style="padding:34px 38px;display:flex;flex-direction:column;justify-content:center;">
+            <div><span class="n" style="font-size:62px;">約40</span><span class="u">分</span></div>
+            <div class="lbl">東京へ新幹線で ── 若い通勤者・移住者が流入</div>
+          </div>
+          <div class="card stat" style="padding:34px 38px;display:flex;flex-direction:column;justify-content:center;">
+            <div><span class="n" style="font-size:62px;">県内2</span><span class="u">位</span></div>
+            <div class="lbl">製造品出荷額 ── 厚い産業基盤</div>
+          </div>
+          <div class="card stat" style="padding:34px 38px;display:flex;flex-direction:column;justify-content:center;">
+            <div><span class="n" style="font-size:62px;">25.5</span><span class="u">%</span></div>
+            <div class="lbl">高齢化率 ── 全国平均より低く、若い世代が多い</div>
+          </div>
+        </div>
+
+        <div class="panel" style="flex:1;padding:40px 44px;display:flex;flex-direction:column;justify-content:center;">
+          <div class="row center-y" style="justify-content:space-between;margin-bottom:8px;">
+            <span style="font-size:22px;font-weight:700;color:var(--navy);">高齢化率の比較</span>
+            <span class="chip blue">低いほど若い</span>
+          </div>
+          <p class="note" style="margin:0 0 30px;">全国平均より3.2ポイント低い</p>
+          <div class="col gap-m">
+            <div>
+              <div class="row center-y" style="justify-content:space-between;margin-bottom:10px;">
+                <span style="font-size:22px;font-weight:600;color:var(--navy);">小山市</span>
+                <span class="num" style="font-size:24px;font-weight:700;color:var(--blue-deep);">25.5%</span>
+              </div>
+              <div class="bar-track" style="height:34px;"><div class="bar-fill" style="width:88.9%;background:var(--blue);"></div></div>
+            </div>
+            <div>
+              <div class="row center-y" style="justify-content:space-between;margin-bottom:10px;">
+                <span style="font-size:22px;font-weight:600;color:var(--text-2);">全国平均</span>
+                <span class="num" style="font-size:24px;font-weight:700;color:var(--text-2);">28.7%</span>
+              </div>
+              <div class="bar-track" style="height:34px;"><div class="bar-fill" style="width:100%;background:var(--d4);"></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="foot"><span class="brand"><img src="assets/logo-unispect.png" style="height:24px;opacity:.6;"> 小山市 地域創生DX事業 提案書</span><span class="pg">04</span></div>
+    </div>
+  </section>
+
+  <!-- ============ 05 — 02 課題 ============ -->
+  <section data-label="02 地元消費の課題">
+    <div class="slide">
+      <div class="head">
+        <div class="sec-no"><span class="bar"></span>02 ｜ 小山市の現状と課題</div>
+      </div>
+      <h2 style="font-family:var(--serif);font-weight:700;font-size:52px;color:var(--navy);margin:-22px 0 44px;">しかし、地元消費の現場では空洞化が進む</h2>
+
+      <div class="row gap-l" style="flex:1;align-items:center;">
+        <div class="col center-y" style="flex:none;width:430px;">
+          <div class="donut" style="background:conic-gradient(var(--blue) 0 37%, var(--panel-2) 37% 100%);">
+            <div class="donut-hole">
+              <span class="num" style="font-size:78px;font-weight:700;color:var(--navy);line-height:1;">37<span style="font-size:38px;">%</span></span>
+              <span style="font-size:19px;color:var(--text-2);margin-top:6px;text-align:center;line-height:1.4;">就業者が<br>市外に通勤</span>
+            </div>
+          </div>
+          <p class="note" style="text-align:center;margin:26px 0 0;max-width:340px;">昼間人口が市外に流出し、<br>地元での消費が生まれにくい構造</p>
+        </div>
+
+        <div class="col gap-m grow">
+          <div class="issue"><span class="im">A</span><div><b>昼間の地元消費が弱い</b><p>就業者の37%が市外へ通勤。日中の購買が市外に流れ、地元店舗に還元されにくい。</p></div></div>
+          <div class="issue"><span class="im">B</span><div><b>小山駅西口の商店街が衰退</b><p>老舗店の閉店が続き、まちの賑わいと回遊性が失われつつある。</p></div></div>
+          <div class="issue"><span class="im">C</span><div><b>デジタル化の遅れで若い客が離れる</b><p>中小店舗のデジタル対応が進まず、20〜30代との接点が細っている。</p></div></div>
+        </div>
+      </div>
+      <div class="foot"><span class="brand"><img src="assets/logo-unispect.png" style="height:24px;opacity:.6;"> 小山市 地域創生DX事業 提案書</span><span class="pg">05</span></div>
+    </div>
+  </section>
+
+  <!-- ============ 06 — 02 予約の壁 ============ -->
+  <section data-label="02 予約の壁">
+    <div class="slide divider">
+      <div style="position:absolute; inset:0; background:radial-gradient(1100px 700px at 78% 18%, rgba(44,108,176,.16), transparent 62%);"></div>
+      <div class="slide" style="position:relative;padding:96px 132px 88px;">
+        <div class="head">
+          <div class="sec-no" style="color:var(--blue);"><span class="bar"></span>02 ｜ 最大の問題</div>
+        </div>
+        <h2 style="font-family:var(--serif);font-weight:700;font-size:54px;color:#fff;margin:-22px 0 8px;">「電話でしか予約できない店」</h2>
+        <p style="font-size:24px;color:var(--on-navy-2);margin:0 0 56px;">スマートフォンで育った20〜30代は、電話予約を避ける。</p>
+
+        <div class="row center-y" style="gap:0;flex:none;margin-bottom:54px;">
+          <div class="fnl"><span class="fn-i">01</span><b>予約できない</b><span>電話のみの受付</span></div>
+          <div class="fn-ar">→</div>
+          <div class="fnl"><span class="fn-i">02</span><b>行かない</b><span>そのまま離脱</span></div>
+          <div class="fn-ar">→</div>
+          <div class="fnl"><span class="fn-i">03</span><b>リピートしない</b><span>接点が生まれない</span></div>
+          <div class="fn-ar">→</div>
+          <div class="fnl out"><span class="fn-i">04</span><b>地元消費の空洞化</b><span>積み重なる損失</span></div>
+        </div>
+
+        <p class="quote" style="color:#fff;font-size:42px;">
+          若者が「来たい」と思っても、<span class="hl" style="background:linear-gradient(transparent 60%, rgba(44,108,176,.45) 60%);">予約の壁で離脱している</span>のです。
+        </p>
+        <div class="foot" style="color:var(--on-navy-2);"><span class="brand" style="color:var(--on-navy-2);"><img src="assets/logo-unispect-white.png" style="height:24px;opacity:.7;"> 小山市 地域創生DX事業 提案書</span><span class="pg">06</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 07 — 03 解決策 概要 ============ -->
+  <section data-label="03 解決策の核">
+    <div class="slide">
+      <div class="head">
+        <div class="sec-no"><span class="bar"></span>03 ｜ 私たちが提供する解決策</div>
+      </div>
+      <h2 style="font-family:var(--serif);font-weight:700;font-size:50px;color:var(--navy);margin:-22px 0 46px;line-height:1.18;">「電話予約をLINE予約に変える」だけで、若い客が戻ってくる</h2>
+
+      <div class="row center-y gap-m" style="flex:1;">
+        <div class="ba ba-before">
+          <span class="chip ghost" style="align-self:flex-start;">BEFORE</span>
+          <div class="ba-h">電話のみの予約</div>
+          <ul class="ba-list">
+            <li>営業時間内しか受付できない</li>
+            <li>電話対応に追われ、取りこぼしが発生</li>
+            <li>若い客が「予約の手間」で離脱</li>
+          </ul>
+        </div>
+
+        <div class="ba-arrow">
+          <div class="ba-arrow-c">→</div>
+        </div>
+
+        <div class="ba ba-after">
+          <span class="chip blue" style="align-self:flex-start;">AFTER</span>
+          <div class="ba-h" style="color:#fff;">LINEで予約が完結</div>
+          <ul class="ba-list after">
+            <li><b>客側：</b>24時間いつでもLINEで予約完結</li>
+            <li><b>店舗側：</b>予約管理の工数が激減、取りこぼしゼロ</li>
+            <li><b>効果：</b>若年客の来店率向上・リピーター増加</li>
+          </ul>
+        </div>
+      </div>
+      <div class="foot"><span class="brand"><img src="assets/logo-unispect.png" style="height:24px;opacity:.6;"> 小山市 地域創生DX事業 提案書</span><span class="pg">07</span></div>
+    </div>
+  </section>
+
+  <!-- ============ 08 — 03 3つの提供 ============ -->
+  <section data-label="03 3つの提供">
+    <div class="slide">
+      <div class="head">
+        <div class="sec-no"><span class="bar"></span>03 ｜ 私たちが提供する解決策</div>
+      </div>
+      <h2 style="font-family:var(--serif);font-weight:700;font-size:50px;color:var(--navy);margin:-22px 0 40px;">3つをセットで提供します</h2>
+
+      <div class="row gap-m" style="flex:1;align-items:stretch;">
+        <div class="svc">
+          <div class="svc-top">
+            <span class="svc-ic">予約</span>
+            <span class="svc-by">社内開発チーム</span>
+          </div>
+          <h3>LINE予約システム</h3>
+          <p>電話予約をLINEで完結させる仕組みを導入。</p>
+          <ul class="clist svc-cl">
+            <li><span class="mk">●</span>店舗：予約管理の工数が激減・取りこぼしゼロ</li>
+            <li><span class="mk">●</span>客：24時間いつでもLINEで予約完結</li>
+            <li><span class="mk">●</span>若年客の来店率向上・リピーター増加</li>
+          </ul>
+          <div class="svc-price"><span>初期 <b>20〜25</b>万円</span><span>保守 月<b>5</b>万円〜</span></div>
+        </div>
+
+        <div class="svc">
+          <div class="svc-top">
+            <span class="svc-ic">Web</span>
+            <span class="svc-by">WordPress / フルスクラッチ</span>
+          </div>
+          <h3>HP・LP制作＋MEO対策</h3>
+          <p>検索した若者が店舗情報にたどり着く導線を整える。</p>
+          <ul class="clist svc-cl">
+            <li><span class="mk">●</span>スマホ対応・SEO込み</li>
+            <li><span class="mk">●</span>MEO：「小山市 ○○」検索で上位表示。若年集客に直結</li>
+            <li><span class="mk">●</span>実績：公開3ヶ月で検索流入3.7倍／マップ上位3位</li>
+          </ul>
+          <div class="svc-price"><span>初期 <b>5〜20</b>万円</span><span>保守 月<b>1</b>万円〜</span></div>
+        </div>
+
+        <div class="svc">
+          <div class="svc-top">
+            <span class="svc-ic">SNS</span>
+            <span class="svc-by">学生チーム</span>
+          </div>
+          <h3>SNS運用</h3>
+          <p>TikTok・Instagram等で地元の若者へ店舗の魅力を届ける。</p>
+          <ul class="clist svc-cl">
+            <li><span class="mk">●</span>学生が撮影・編集・投稿を担当</li>
+            <li><span class="mk">●</span>SNSが苦手なオーナーでも丸投げOK</li>
+            <li><span class="mk">●</span>実績：半年でフォロワー2,000人／来客2〜3倍</li>
+          </ul>
+          <div class="svc-price"><span>月 <b>2〜10</b>万円</span></div>
+        </div>
+      </div>
+      <div class="foot"><span class="brand"><img src="assets/logo-unispect.png" style="height:24px;opacity:.6;"> 小山市 地域創生DX事業 提案書</span><span class="pg">08</span></div>
+    </div>
+  </section>
+
+  <!-- ============ 09 — 04 ABCテスト概要 ============ -->
+  <section data-label="04 ABCテスト">
+    <div class="slide">
+      <div class="head">
+        <div class="sec-no"><span class="bar"></span>04 ｜ ABCテスト（実証実験）</div>
+      </div>
+      <h2 style="font-family:var(--serif);font-weight:700;font-size:50px;color:var(--navy);margin:-22px 0 14px;">「提案して終わり」にしない</h2>
+      <p class="body" style="margin:0 0 42px;color:var(--text-2);">私たちは成果を<b style="color:var(--navy);">数値で検証</b>します。小山市で2業種を対象に、内容を変えた実証実験を行います。</p>
+
+      <div class="row gap-m" style="flex:1;align-items:stretch;">
+        <div class="card" style="flex:1;padding:44px 48px;display:flex;flex-direction:column;">
+          <div class="row center-y" style="gap:18px;margin-bottom:24px;">
+            <span class="svc-ic" style="background:var(--navy);">飲食</span>
+            <h3 style="font-family:var(--serif);font-weight:700;font-size:32px;color:var(--navy);margin:0;">飲食店</h3>
+          </div>
+          <p style="font-size:24px;color:var(--text);font-weight:600;margin:0 0 18px;">LINE予約 × LINE注文</p>
+          <p class="body" style="font-size:22px;color:var(--text-2);margin:0;">電話予約・口頭注文をLINEに集約。予約は24時間受付で電話対応をゼロに、注文はテーブルのQRコードからLINEで完結し、若い客のストレスを激減させます。</p>
+        </div>
+        <div class="card" style="flex:1;padding:44px 48px;display:flex;flex-direction:column;">
+          <div class="row center-y" style="gap:18px;margin-bottom:24px;">
+            <span class="svc-ic" style="background:var(--gold);">美容</span>
+            <h3 style="font-family:var(--serif);font-weight:700;font-size:32px;color:var(--navy);margin:0;">美容室</h3>
+          </div>
+          <p style="font-size:24px;color:var(--text);font-weight:600;margin:0 0 18px;">Webページ制作 ＋ MEO対策</p>
+          <p class="body" style="font-size:22px;color:var(--text-2);margin:0;">予約はホットペッパーが現場の最適解。そこへ競合せず、<b style="color:var(--navy);">「人柄・雰囲気・こだわり」を伝えるWeb</b>とMEOで、Googleマップ経由の新規客の導線を太くします。</p>
+        </div>
+      </div>
+      <div class="foot"><span class="brand"><img src="assets/logo-unispect.png" style="height:24px;opacity:.6;"> 小山市 地域創生DX事業 提案書</span><span class="pg">09</span></div>
+    </div>
+  </section>
+
+  <!-- ============ 10 — 04 ダイニー比較 ============ -->
+  <section data-label="04 料金比較">
+    <div class="slide">
+      <div class="head">
+        <div class="sec-no"><span class="bar"></span>04 ｜ 飲食店 — 大手との料金比較</div>
+      </div>
+      <h2 style="font-family:var(--serif);font-weight:700;font-size:50px;color:var(--navy);margin:-22px 0 14px;">「必要な機能だけ」で、地域店舗に届く価格に</h2>
+      <p class="body" style="margin:0 0 38px;color:var(--text-2);font-size:22px;">大手「ダイニー」は機材込み・全国チェーン向けの大規模設計。Unispectは地域店舗向けにピンポイント設計します。</p>
+
+      <div class="row gap-l" style="flex:1;align-items:stretch;">
+        <!-- chart -->
+        <div class="panel" style="flex:1.15;padding:42px 48px;display:flex;flex-direction:column;justify-content:center;">
+          <div class="row center-y" style="justify-content:space-between;margin-bottom:34px;">
+            <span style="font-size:23px;font-weight:700;color:var(--navy);">初期費用の比較</span>
+            <div class="row gap-s" style="font-size:18px;">
+              <span class="lg"><i style="background:var(--d4);"></i>ダイニー</span>
+              <span class="lg"><i style="background:var(--blue);"></i>Unispect</span>
+            </div>
+          </div>
+          <div class="cbars">
+            <div class="cbar"><div class="cbar-fill" style="height:100%;background:var(--d4);"><span>30万円〜</span></div><label>ダイニー</label></div>
+            <div class="cbar"><div class="cbar-fill" style="height:33.3%;background:var(--blue);"><span>10万円</span></div><label>Unispect</label></div>
+          </div>
+          <p class="note" style="margin:30px 0 0;text-align:center;">初期費用は <b style="color:var(--blue-deep);">約1/3</b>。導入店舗が増えるほどコストを下げる仕組みを検討中。</p>
+        </div>
+
+        <!-- table -->
+        <div style="flex:1.35;display:flex;flex-direction:column;justify-content:center;">
+          <table class="t">
+            <thead><tr><th>費用項目</th><th>ダイニー（業界大手）</th><th>Unispect</th></tr></thead>
+            <tbody>
+              <tr><td>初期費用</td><td>30万円〜（機材費込み）</td><td class="em num">10万円</td></tr>
+              <tr><td>月額費用</td><td>4〜4.4万円〜</td><td class="em num">3〜5万円</td></tr>
+              <tr><td>決済手数料</td><td>1.888%〜</td><td>別途相談</td></tr>
+              <tr><td>設計思想</td><td>全国チェーン向け大規模</td><td class="em">地域店舗向けピンポイント</td></tr>
+            </tbody>
+          </table>
+          <p class="note" style="margin:20px 0 0;">※ダイニーの料金は公式非公開のため、第三者メディア調査（2024年）に基づく参考値です。</p>
+        </div>
+      </div>
+      <div class="foot"><span class="brand"><img src="assets/logo-unispect.png" style="height:24px;opacity:.6;"> 小山市 地域創生DX事業 提案書</span><span class="pg">10</span></div>
+    </div>
+  </section>
+
+  <!-- ============ 11 — 04 美容室 ============ -->
+  <section data-label="04 美容室">
+    <div class="slide">
+      <div class="head">
+        <div class="sec-no"><span class="bar"></span>04 ｜ 美容室 — Webページ ＋ MEO</div>
+      </div>
+      <h2 style="font-family:var(--serif);font-weight:700;font-size:50px;color:var(--navy);margin:-22px 0 40px;">「人となり」を伝え、集客チャネルを複線化する</h2>
+
+      <div class="row gap-l" style="flex:1;align-items:stretch;">
+        <div class="col gap-m" style="flex:1.4;">
+          <div class="card" style="padding:34px 38px;flex:1;display:flex;flex-direction:column;justify-content:center;">
+            <span class="chip blue" style="align-self:flex-start;margin-bottom:16px;">Webページ制作</span>
+            <p class="body" style="margin:0;font-size:22px;color:var(--text-2);">ホットペッパーでは表現しきれない<b style="color:var(--navy);">スタッフの想い・施術のこだわり・お店の空気感</b>を伝えるコンテンツが、新規顧客の来店決定打になります。</p>
+          </div>
+          <div class="card" style="padding:34px 38px 24px;flex:1;display:flex;flex-direction:column;justify-content:center;">
+            <span class="chip gold" style="align-self:flex-start;margin-bottom:16px;">MEO対策</span>
+            <p class="body" style="margin:0;font-size:22px;color:var(--text-2);">「小山市 美容室」検索時のGoogleマップ上位表示を狙う。ホットペッパー経由とは別に、<b style="color:var(--navy);">Googleマップからの新規導線</b>を太くします。</p>
+          </div>
+        </div>
+
+        <div class="panel" style="flex:1;padding:44px 46px;display:flex;flex-direction:column;justify-content:center;">
+          <div style="font-size:22px;font-weight:700;color:var(--navy);margin-bottom:26px;">費用目安</div>
+          <div class="pr"><span>導入費（初期）</span><b class="num">5万円〜</b></div>
+          <div class="pr"><span>月額保守・MEO管理</span><b class="num">1〜2万円</b></div>
+          <p class="note" style="margin:30px 0 0;">既存のホットペッパー運用と併用し、競合せずに集客チャネルを増やす設計です。</p>
+        </div>
+      </div>
+      <div class="foot"><span class="brand"><img src="assets/logo-unispect.png" style="height:24px;opacity:.6;"> 小山市 地域創生DX事業 提案書</span><span class="pg">11</span></div>
+    </div>
+  </section>
+
+  <!-- ============ 12 — 04 KPI設計 ============ -->
+  <section data-label="04 KPI設計">
+    <div class="slide">
+      <div class="head">
+        <div class="sec-no"><span class="bar"></span>04 ｜ テスト設計・KPI</div>
+      </div>
+      <h2 style="font-family:var(--serif);font-weight:700;font-size:50px;color:var(--navy);margin:-22px 0 36px;">3パターンで、計測可能な目標を置く</h2>
+
+      <div class="row gap-m" style="margin-bottom:30px;">
+        <div class="kpi">
+          <div class="kpi-h"><span class="kpi-t">A</span><div><b>飲食店</b><span>LINE予約のみ</span></div></div>
+          <div class="kpi-row"><span>LINE経由予約比率</span><b>50%以上</b></div>
+          <div class="kpi-row"><span>月間LINE予約数</span><b>+20件以上</b></div>
+          <p class="kpi-m">測定：LINE公式アカウント予約ログ</p>
+        </div>
+        <div class="kpi">
+          <div class="kpi-h"><span class="kpi-t" style="background:var(--blue);color:rgb(255, 255, 255);">B</span><div><b>飲食店</b><span>予約＋注文＋MEO</span></div></div>
+          <div class="kpi-row"><span>注文点数/客（クロスセル）</span><b>+10%以上</b></div>
+          <div class="kpi-row"><span>マップ Webクリック</span><b>月50件・3倍</b></div>
+          <p class="kpi-m">測定：LINE注文ログ／ビジネスプロフィール</p>
+        </div>
+        <div class="kpi">
+          <div class="kpi-h"><span class="kpi-t" style="background:var(--gold);">C</span><div><b>美容室</b><span>Web＋MEO</span></div></div>
+          <div class="kpi-row"><span>Web経由の新規予約</span><b>月+8件以上</b></div>
+          <div class="kpi-row"><span>マップ Webクリック</span><b>月30件・3倍</b></div>
+          <p class="kpi-m">測定：予約フォーム初回フラグ／インサイト</p>
+        </div>
+      </div>
+
+      <div class="cnote">
+        <span class="cnote-label">成功の定義</span>
+        <p class="body" style="margin:0;font-size:21px;color:var(--text-2);">各KPIは導入前月のベースライン実測値を起点に評価。計測はデジタルログで完結し、月次で市と共有。大手の数倍成長を約束するのではなく、3〜6ヶ月で「仕組みを作り・計測し・次の判断材料を提供する」ことを成功とします。</p>
+      </div>
+      <div class="foot"><span class="brand"><img src="assets/logo-unispect.png" style="height:24px;opacity:.6;"> 小山市 地域創生DX事業 提案書</span><span class="pg">12</span></div>
+    </div>
+  </section>
+
+  <!-- ============ 13 — 05 メリット ============ -->
+  <section data-label="05 小山市のメリット">
+    <div class="slide">
+      <div class="head">
+        <div class="sec-no"><span class="bar"></span>05 ｜ 小山市にとってのメリット</div>
+      </div>
+      <h2 style="font-family:var(--serif);font-weight:700;font-size:50px;color:var(--navy);margin:-22px 0 40px;">地域経済・若者・発信、3つの好循環</h2>
+
+      <div class="row gap-m" style="flex:1;align-items:stretch;">
+        <div class="merit">
+          <span class="merit-n">01</span>
+          <h3>地域経済への貢献</h3>
+          <ul class="clist">
+            <li><span class="mk">●</span>地元店舗の売上回復 → 域内消費の循環</li>
+            <li><span class="mk">●</span>若い客層が地元に戻る → 商店街の賑わい再生</li>
+            <li><span class="mk">●</span>閉店・廃業の抑制 → 地域雇用の維持</li>
+          </ul>
+        </div>
+        <div class="merit">
+          <span class="merit-n">02</span>
+          <h3>若者の地元定着</h3>
+          <ul class="clist">
+            <li><span class="mk">●</span>「地元に面白い店がある」体験の積み重ね</li>
+            <li><span class="mk">●</span>若者の小山市への愛着が生まれる</li>
+            <li><span class="mk">●</span>SNS話題化で市外からの来訪者も増加</li>
+          </ul>
+        </div>
+        <div class="merit">
+          <span class="merit-n">03</span>
+          <h3>先進事例としての発信</h3>
+          <ul class="clist">
+            <li><span class="mk">●</span>「地方DXの成功モデル都市」として全国発信</li>
+            <li><span class="mk">●</span>結果をもとに他市町村へ横展開が可能</li>
+            <li><span class="mk">●</span>行政・学生・民間の三位一体という新しい形</li>
+          </ul>
+        </div>
+      </div>
+      <div class="foot"><span class="brand"><img src="assets/logo-unispect.png" style="height:24px;opacity:.6;"> 小山市 地域創生DX事業 提案書</span><span class="pg">13</span></div>
+    </div>
+  </section>
+
+  <!-- ============ 14 — 06 なぜ学生チーム ============ -->
+  <section data-label="06 なぜ学生チーム">
+    <div class="slide">
+      <div class="head">
+        <div class="sec-no"><span class="bar"></span>06 ｜ なぜ学生チームなのか</div>
+      </div>
+      <h2 style="font-family:var(--serif);font-weight:700;font-size:50px;color:var(--navy);margin:-22px 0 38px;">安くて・速くて・安全。三拍子を地元価格で</h2>
+
+      <div class="row gap-l" style="flex:1;align-items:stretch;">
+        <div class="panel" style="flex:1;padding:40px 44px;display:flex;flex-direction:column;justify-content:center;">
+          <div class="row center-y" style="justify-content:space-between;margin-bottom:30px;">
+            <span style="font-size:22px;font-weight:700;color:var(--navy);">同等支援の初期費用</span>
+            <span class="chip blue">最大1/6以下</span>
+          </div>
+          <div class="cbars" style="height:250px;gap:64px;">
+            <div class="cbar"><div class="cbar-fill" style="height:100%;background:var(--d4);"><span>150〜500万円</span></div><label>大手ITベンダー</label></div>
+            <div class="cbar"><div class="cbar-fill" style="height:18%;background:var(--blue);"><span>25〜45万円</span></div><label>Unispect</label></div>
+          </div>
+          <p class="note" style="margin:28px 0 0;text-align:center;">月額もUnispectは8〜20万円。中小店舗でも導入できる価格帯です。</p>
+        </div>
+
+        <div class="col gap-m" style="flex:1;">
+          <div class="why"><b>コストの壁を取り除く</b><p>「必要な部分だけ」を作るため、大手の数分の一の価格を実現。</p></div>
+          <div class="why"><b>若者の視点で動く</b><p>何が刺さるか・どんな予約体験なら若者が動くか。同世代だからこそ分かるリアルで施策を設計。</p></div>
+          <div class="why"><b>技術は本物</b><p>AI活用で従来比3〜5倍の開発スピード。ホワイトハッカーがセキュリティ診断も実施。</p>
+            <div class="row gap-s" style="margin-top:14px;flex-wrap:wrap;">
+              <span class="chip ghost">工数80%削減</span><span class="chip ghost">納期3週間</span><span class="chip ghost">作業2時間→5分</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="foot"><span class="brand"><img src="assets/logo-unispect.png" style="height:24px;opacity:.6;"> 小山市 地域創生DX事業 提案書</span><span class="pg">14</span></div>
+    </div>
+  </section>
+
+  <!-- ============ 15 — 07 費用分担 ============ -->
+  <section data-label="07 費用負担の分担">
+    <div class="slide">
+      <div class="head">
+        <div class="sec-no"><span class="bar"></span>07 ｜ 費用負担の分担</div>
+      </div>
+      <h2 style="font-family:var(--serif);font-weight:700;font-size:50px;color:var(--navy);margin:-22px 0 34px;">行政の費用負担はゼロ。役割で連携する</h2>
+
+      <div class="row gap-l" style="flex:1;align-items:stretch;">
+        <div style="flex:1.5;display:flex;flex-direction:column;justify-content:center;">
+          <table class="t" style="font-size:20px;">
+            <thead><tr><th>項目</th><th>行政（小山市）</th><th>参加店舗</th><th>Unispect</th></tr></thead>
+            <tbody>
+              <tr><td>システム・制作費用</td><td class="em">なし</td><td>負担（右表）</td><td>構築・運用</td></tr>
+              <tr><td>店舗の選定・紹介</td><td>商工会等への橋渡し</td><td>—</td><td>—</td></tr>
+              <tr><td>広報・告知</td><td>市公式媒体での周知</td><td>—</td><td>—</td></tr>
+              <tr><td>データ計測・分析</td><td>結果共有の受け取り</td><td>データ提供協力</td><td>計測・レポート</td></tr>
+              <tr><td>成果報告</td><td>—</td><td>—</td><td>月次で市と共有</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="panel" style="flex:1;padding:38px 42px;display:flex;flex-direction:column;justify-content:center;">
+          <div style="font-size:22px;font-weight:700;color:var(--navy);margin-bottom:22px;">参加店舗の費用目安</div>
+          <div class="fee"><span class="fee-t">A</span><div class="fee-x"><b>飲食・LINE予約のみ</b><span>初期 <i>10万円</i>／月 <i>3〜5万円</i></span></div></div>
+          <div class="fee"><span class="fee-t" style="background:var(--blue);">B</span><div class="fee-x"><b>飲食・予約＋注文＋MEO</b><span>初期 <i>10〜15万円</i>／月 <i>3〜6万円</i></span></div></div>
+          <div class="fee"><span class="fee-t" style="background:var(--gold);">C</span><div class="fee-x"><b>美容室・Web＋MEO</b><span>初期 <i>5万円〜</i>／月 <i>1〜2万円</i></span></div></div>
+          <p class="note" style="margin:22px 0 0;">実証実験の参加店舗は、導入費用を個別にご相談いただけます。</p>
+        </div>
+      </div>
+      <div class="foot"><span class="brand"><img src="assets/logo-unispect.png" style="height:24px;opacity:.6;"> 小山市 地域創生DX事業 提案書</span><span class="pg">15</span></div>
+    </div>
+  </section>
+
+  <!-- ============ 16 — 08 リスクと対策 ============ -->
+  <section data-label="08 リスクと対策">
+    <div class="slide">
+      <div class="head">
+        <div class="sec-no"><span class="bar"></span>08 ｜ リスクと対策</div>
+      </div>
+      <h2 style="font-family:var(--serif);font-weight:700;font-size:50px;color:var(--navy);margin:-22px 0 36px;">想定リスクと対応方針を、事前に整理する</h2>
+
+      <div class="col gap-m" style="flex:1;">
+        <div class="risk">
+          <div class="risk-l"><span class="risk-i">!</span><b>KPI未達・成果が出なかった場合</b></div>
+          <p>3ヶ月時点で中間評価を実施。「継続・改善・終了」を市と共同で判断。Exit条件を事前合意し、失敗を次の施策設計に活かす。</p>
+        </div>
+        <div class="risk">
+          <div class="risk-l"><span class="risk-i">!</span><b>参加店舗が集まらない</b></div>
+          <p>商工会・商店街組合への橋渡しを行政に協力いただくことを前提とするが、難航時はUnispect独自の営業で直接開拓。最低3店舗の確保を実験開始の条件とする。</p>
+        </div>
+        <div class="risk">
+          <div class="risk-l"><span class="risk-i">!</span><b>システムトラブル・個人情報漏洩</b></div>
+          <p>導入前にホワイトハッカーがセキュリティ診断を実施。LINE利用規約・個人情報保護法に準拠した設計とし、万一の連絡・対応フローを店舗・市と事前共有する。</p>
+        </div>
+      </div>
+
+      <div class="cnote" style="margin-top:28px;">
+        <span class="cnote-label">基本方針</span>
+        <p class="body" style="margin:0;font-size:21px;color:var(--text-2);">「完璧な成功」より「学びを得ながら前進する」ことを目的とします。リスクが顕在化した際も、データと透明性をもって市と共有し、次の判断材料とします。</p>
+      </div>
+      <div class="foot"><span class="brand"><img src="assets/logo-unispect.png" style="height:24px;opacity:.6;"> 小山市 地域創生DX事業 提案書</span><span class="pg">16</span></div>
+    </div>
+  </section>
+
+  <!-- ============ 17 — 09 連携で描ける未来 ============ -->
+  <section data-label="09 行政との連携">
+    <div class="slide divider">
+      <div style="position:absolute; inset:0; background:radial-gradient(1100px 700px at 20% 20%, rgba(44,108,176,.16), transparent 62%);"></div>
+      <div class="slide" style="position:relative;padding:96px 132px 88px;">
+        <div class="head">
+          <div class="sec-no" style="color:var(--blue);"><span class="bar"></span>09 ｜ 行政との連携で描ける未来</div>
+        </div>
+        <h2 style="font-family:var(--serif);font-weight:700;font-size:48px;color:#fff;margin:-22px 0 6px;">私たちが行政に求めるのは、費用ではありません。</h2>
+        <p class="quote" style="color:#fff;font-size:50px;margin:18px 0 50px;"><span class="hl" style="background:linear-gradient(transparent 58%, rgba(44,108,176,.45) 58%);">「一緒に動いてほしい」</span>ということです。</p>
+
+        <div class="row gap-m" style="flex:none;">
+          <div class="ask"><span class="ask-n">01</span><b>参加店舗の紹介・マッチング</b><p>商工会・商店街との橋渡しへのご協力</p></div>
+          <div class="ask"><span class="ask-n">02</span><b>告知・広報面のサポート</b><p>市の公式媒体での周知等</p></div>
+          <div class="ask"><span class="ask-n">03</span><b>成果データの共同分析</b><p>政策立案への活用</p></div>
+        </div>
+
+        <p style="font-size:25px;color:var(--on-navy);margin:54px 0 0;line-height:1.7;">
+          小山市が<b style="color:#fff;">「実証実験のフィールド」</b>を提供し、Unispectが<b style="color:#fff;">「実行と成果」</b>を担う。<br>この役割分担で、地域に本当の変化を生み出せると考えています。
+        </p>
+        <div class="foot" style="color:var(--on-navy-2);"><span class="brand" style="color:var(--on-navy-2);"><img src="assets/logo-unispect-white.png" style="height:24px;opacity:.7;"> 小山市 地域創生DX事業 提案書</span><span class="pg">17</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 18 — 10 ロードマップ ============ -->
+  <section data-label="10 ロードマップ">
+    <div class="slide">
+      <div class="head">
+        <div class="sec-no"><span class="bar"></span>10 ｜ ロードマップ</div>
+      </div>
+      <h2 style="font-family:var(--serif);font-weight:700;font-size:50px;color:var(--navy);margin:-22px 0 56px;">合意から横展開まで、4つのフェーズ</h2>
+
+      <div class="road">
+        <div class="road-line"></div>
+        <div class="ph">
+          <div class="ph-dot">1</div>
+          <div class="ph-card">
+            <span class="ph-when">1〜2ヶ月</span>
+            <b>合意・準備</b>
+            <p>連携合意、参加店舗の選定、システム構築</p>
+          </div>
+        </div>
+        <div class="ph">
+          <div class="ph-dot" style="background:var(--blue);">2</div>
+          <div class="ph-card">
+            <span class="ph-when">3〜6ヶ月</span>
+            <b>ABCテスト実施</b>
+            <p>各パターンで実証実験を開始。月次でデータ計測</p>
+          </div>
+        </div>
+        <div class="ph">
+          <div class="ph-dot" style="background:var(--blue);">3</div>
+          <div class="ph-card">
+            <span class="ph-when">1ヶ月</span>
+            <b>成果共有・分析</b>
+            <p>数値結果を市と共有。成功モデルの特定</p>
+          </div>
+        </div>
+        <div class="ph">
+          <div class="ph-dot" style="background:var(--gold);">4</div>
+          <div class="ph-card">
+            <span class="ph-when">以降</span>
+            <b>横展開</b>
+            <p>市内の他店舗・他市町村への展開</p>
+          </div>
+        </div>
+      </div>
+      <div class="foot"><span class="brand"><img src="assets/logo-unispect.png" style="height:24px;opacity:.6;"> 小山市 地域創生DX事業 提案書</span><span class="pg">18</span></div>
+    </div>
+  </section>
+
+  <!-- ============ 19 — 11 私たちについて ============ -->
+  <section data-label="11 私たちについて">
+    <div class="slide">
+      <div class="head">
+        <div class="sec-no"><span class="bar"></span>11 ｜ 私たちについて</div>
+      </div>
+      <h2 style="font-family:var(--serif);font-weight:700;font-size:50px;color:var(--navy);margin:-22px 0 40px;">学生団体 Unispect ／ 合同会社CDM</h2>
+
+      <div class="row gap-l" style="flex: 1; align-items: stretch; height: 724px">
+        <div class="col gap-m" style="flex:1.25;">
+          <div class="card" style="padding:34px 38px;">
+            <div style="font-size:22px;font-weight:700;color:var(--navy);margin-bottom:20px;">メンバー</div>
+            <div class="mem"><div class="mem-av">黒</div><div><b>黒瀬 海月</b><span>代表</span></div></div>
+            <div class="mem" style="border-bottom:none;"><div class="mem-av" style="background:var(--gold);">岩</div><div><b>岩切 建吾</b><span>メンバー（小山市生まれ・小山市育ち）</span></div></div>
+          </div>
+          <div class="card" style="padding:30px 38px;">
+            <div style="font-size:22px;font-weight:700;color:var(--navy);margin-bottom:18px;">実績</div>
+            <div class="row gap-m">
+              <div class="stat"><div><span class="n" style="font-size:42px;">80</span><span class="u">社+</span></div><div class="lbl" style="font-size:18px;white-space:nowrap;">SNS支援</div></div>
+              <div class="stat"><div><span class="n" style="font-size:42px;">570</span><span class="u">万再生</span></div><div class="lbl" style="font-size:18px;white-space:nowrap;">最大</div></div>
+              <div class="stat"><div><span class="n" style="font-size:42px;">80</span><span class="u">%減</span></div><div class="lbl" style="font-size:18px;white-space:nowrap;">開発工数</div></div>
+              <div class="stat"><div><span class="n" style="font-size:42px;">3</span><span class="u">社+</span></div><div class="lbl" style="font-size:18px;white-space:nowrap;">DX研修・コンサル</div></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="panel" style="flex:1;padding:38px 42px;display:flex;flex-direction:column;justify-content:center;height:550px;">
+          <div style="font-size:22px;font-weight:700;color:var(--navy);margin-bottom:8px;">運営法人</div>
+          <p class="note" style="margin:0 0 22px;">合同会社CDM</p>
+          <div class="info"><span>会社名</span><b>合同会社CDM</b></div>
+          <div class="info"><span>法人番号</span><b class="num">2021003015576</b></div>
+          <div class="info"><span>代表者名</span><b>岩男 大輝</b></div>
+          <div class="info"><span>住所</span><b>神奈川県平塚市東八幡2-9-29</b></div>
+          <div class="info"><span>インボイス</span><b class="num">T2021003015576（登録有）</b></div>
+        </div>
+      </div>
+      <div class="foot"><span class="brand"><img src="assets/logo-unispect.png" style="height:24px;opacity:.6;"> 小山市 地域創生DX事業 提案書</span><span class="pg">19</span></div>
+    </div>
+  </section>
+
+  <!-- ============ 20 — 12 連絡先 / closing ============ -->
+  <section data-label="12 ご連絡先">
+    <div class="slide divider center" style="padding:120px 150px;">
+      <div style="position:absolute; inset:0; background:
+        radial-gradient(1000px 650px at 85% 85%, rgba(44,108,176,.18), transparent 60%),
+        radial-gradient(820px 540px at 10% 10%, rgba(174,134,58,.12), transparent 60%);"></div>
+      <div style="position:relative;display:flex;flex-direction:column;height:100%;">
+        <div class="grow"></div>
+        <p class="quote" style="color:#fff;font-size:52px;line-height:1.5;margin:0;">
+          「地方の店舗が、デジタルで若者と<br>つながれる社会をつくる」
+        </p>
+        <p style="font-size:26px;color:var(--on-navy);margin:34px 0 0;">── その第一歩を、<span class="hl" style="background:linear-gradient(transparent 58%, rgba(44,108,176,.45) 58%);padding:0 .08em;">小山市から</span>始めさせてください。</p>
+        <div class="grow"></div>
+
+        <div class="row" style="gap:64px;align-items:flex-end;border-top:1px solid rgba(255,255,255,.16);padding-top:42px;">
+          <div class="col" style="gap:14px;">
+            <span style="font-size:18px;color:var(--on-navy-2);letter-spacing:.12em;font-family:var(--num);font-weight:600;">CONTACT</span>
+            <span style="font-size:26px;color:#fff;font-weight:700;">担当：黒瀬 海月（Unispect代表）</span>
+            <div class="row gap-l" style="margin-top:6px;">
+              <span class="ct"><i>TEL</i>070-9129-0907</span>
+              <span class="ct"><i>Email</i>cdmpmo0@gmail.com</span>
+            </div>
+            <div class="row gap-l">
+              <span class="ct"><i>問い合わせ</i>unispect.career2024@gmail.com</span>
+              <span class="ct"><i>Web</i>https://unispect.co.jp/（coming soon）</span>
+            </div>
+          </div>
+          <div class="grow"></div>
+          <img src="assets/logo-unispect-white.png" alt="Unispect" style="height:88px;opacity:.95;">
+        </div>
+      </div>
+    </div>
+  </section>
+
+</deck-stage>
+
+<style>
+/* agenda-specific */
+.ag{ display:flex; gap:26px; align-items:center; padding:24px 0; border-bottom:1px solid var(--line); }
+.ag.last{ border-bottom:none; }
+.ag .agn{ font-family:var(--num); font-weight:600; font-size:34px; color:var(--blue); width:58px; flex:none; }
+.ag .agt{ display:flex; flex-direction:column; gap:3px; }
+.ag .agt b{ font-size:26px; color:var(--navy); font-weight:700; }
+.ag .agt span{ font-size:19px; color:var(--text-2); }
+</style>
+
+<script src="deck-stage.js"></script>
+
+<!-- ===== on-screen controls: thumbnail toggle + present mode ===== -->
+<div class="deck-controls" role="toolbar" aria-label="スライド操作">
+  <button id="btn-rail" class="dc-btn" type="button" aria-pressed="true" title="サムネイルの表示／非表示">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"></rect><line x1="9" y1="4" x2="9" y2="20"></line></svg>
+    <span>サムネイル</span>
+  </button>
+  <button id="btn-present" class="dc-btn primary" type="button" title="プレゼンモード（全画面）">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"></polyline><polyline points="9 21 3 21 3 15"></polyline><line x1="21" y1="3" x2="14" y2="10"></line><line x1="3" y1="21" x2="10" y2="14"></line></svg>
+    <span>プレゼン</span>
+  </button>
+</div>
+<button id="present-exit" class="dc-btn" type="button" title="プレゼンモードを終了（Esc）">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="4 14 10 14 10 20"></polyline><polyline points="20 10 14 10 14 4"></polyline><line x1="14" y1="10" x2="21" y2="3"></line><line x1="3" y1="21" x2="10" y2="14"></line></svg>
+  <span>終了</span>
+</button>
+
+<script>
+(function(){
+  var railBtn = document.getElementById('btn-rail');
+  var presentBtn = document.getElementById('btn-present');
+  var exitBtn = document.getElementById('present-exit');
+
+  /* --- thumbnail rail toggle --- */
+  var railOn = true;
+  try{ if(localStorage.getItem('deck-stage.railVisible') === '0') railOn = false; }catch(e){}
+  function syncRail(){ railBtn.setAttribute('aria-pressed', railOn ? 'true' : 'false'); }
+  syncRail();
+  railBtn.addEventListener('click', function(){
+    railOn = !railOn;
+    window.postMessage({ type:'__deck_rail_visible', on: railOn }, '*');
+    syncRail();
+  });
+
+  /* --- present mode (coupled to fullscreen when available) --- */
+  var presenting = false;
+  function enter(){
+    if(presenting) return; presenting = true;
+    document.body.classList.add('presenting');
+    window.postMessage({ __omelette_presenting: true }, '*');
+    var el = document.documentElement;
+    if(el.requestFullscreen){ el.requestFullscreen().catch(function(){}); }
+  }
+  function exit(){
+    if(!presenting) return; presenting = false;
+    document.body.classList.remove('presenting');
+    window.postMessage({ __omelette_presenting: false }, '*');
+    if(document.fullscreenElement && document.exitFullscreen){ document.exitFullscreen().catch(function(){}); }
+  }
+  presentBtn.addEventListener('click', enter);
+  exitBtn.addEventListener('click', exit);
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape' && presenting) exit(); });
+  document.addEventListener('fullscreenchange', function(){ if(!document.fullscreenElement && presenting) exit(); });
+})();
+</script>
+</body>
+</html>
